@@ -1,0 +1,15 @@
+[
+  {
+    "student_id": "65010001",
+    "status": "active"
+  },
+  {
+    "student_id": "65010002",
+    "status": "suspended",
+    "reason": "disciplinary_action"
+  },
+  {
+    "student_id": "65010003",
+    "status": "active"
+  }
+]

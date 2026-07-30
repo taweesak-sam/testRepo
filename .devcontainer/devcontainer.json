@@ -1,0 +1,15 @@
+{
+  "name": "Student Permission Checker",
+  "image": "mcr.microsoft.com/devcontainers/javascript-node:1-20-bullseye",
+  "postCreateCommand": "npm install",
+  "customizations": {
+    "vscode": {
+      "extensions": [
+        "GitHub.copilot",
+        "dbaeumer.vscode-eslint",
+        "ms-vscode.js-debug"
+      ]
+    }
+  },
+  "forwardPorts": [3000]
+}

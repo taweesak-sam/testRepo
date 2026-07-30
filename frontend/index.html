@@ -1,0 +1,25 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Student Permission Checker</title>
+    <link rel="stylesheet" href="/styles.css" />
+  </head>
+  <body>
+    <main class="container">
+      <h1>Student Permission Checker</h1>
+      <p class="subtitle">Enter an 8-digit student ID</p>
+
+      <form id="permission-form" class="card">
+        <label for="student-id">Student ID</label>
+        <input id="student-id" name="student-id" type="text" placeholder="65010001" maxlength="8" />
+        <button type="submit">Check Permission</button>
+      </form>
+
+      <section id="result" class="card hidden" aria-live="polite"></section>
+    </main>
+
+    <script src="/app.js"></script>
+  </body>
+</html>
